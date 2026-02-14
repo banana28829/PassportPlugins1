@@ -1,0 +1,17 @@
+name: VanillaPassport
+main: com.passport.vanilla.VanillaPassport
+version: 1.0.0
+author: LANMAIN
+api-version: '1.20'
+description: Простая RP-система паспортов для ванильного сервера
+
+commands:
+  passport:
+    description: Управление паспортом
+    usage: /passport <create|show|reissue>
+    aliases: [pass, id]
+
+permissions:
+  passport.use:
+    description: Использование паспорта
+    default: true
